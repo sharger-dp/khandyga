@@ -1,0 +1,13 @@
+{
+  "offsets": {},
+  "properties": {},
+  "extras": [],
+  "locations": {
+    "home": [-236, -395],
+    "store": [222, -44],
+    "truck": [408, -145],
+    "boiler": [665, -235],
+    "lookout": [-412, 172],
+    "station": [604, 261]
+  }
+}

@@ -1,0 +1,17 @@
+Хандыга • Зимний рейс
+
+Геометрия, улицы, адреса и контуры © OpenStreetMap contributors.
+https://www.openstreetmap.org/copyright
+База в src/geo/town.json доступна на условиях ODbL 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+Фильтрация и преобразование описаны в tools/import-osm.js.
+Оригинальные схемы Яндекса и 2ГИС в игру не включены.
+
+Слой высот на основе Copernicus DEM GLO-30, квадрат N62 E135.
+https://registry.opendata.aws/copernicus-dem/
+https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+
+Terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+Three.js r180 is distributed under the MIT license. See THREE-LICENSE.txt.
